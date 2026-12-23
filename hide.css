@@ -1,0 +1,4 @@
+html[data-hidesidebar] ytd-watch-flexy #related,
+html[data-hidehome] ytd-browse[page-subtype="home"] {
+  display: none !important;
+}

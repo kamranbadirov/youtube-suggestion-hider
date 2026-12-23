@@ -1,0 +1,57 @@
+:root {
+  color-scheme: light dark;
+  font: 14px system-ui, sans-serif;
+}
+
+body {
+  width: 220px;
+  margin: 0;
+  padding: 16px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 15px;
+}
+
+label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 0;
+  cursor: pointer;
+}
+
+input {
+  appearance: none;
+  width: 36px;
+  height: 20px;
+  margin: 0;
+  border-radius: 10px;
+  background: #767676;
+  cursor: pointer;
+}
+
+input::before {
+  content: "";
+  display: block;
+  width: 16px;
+  height: 16px;
+  margin: 2px;
+  border-radius: 50%;
+  background: #fff;
+  transition: transform 0.15s;
+}
+
+input:checked {
+  background: #d00;
+}
+
+input:checked::before {
+  transform: translateX(16px);
+}
+
+input:focus-visible {
+  outline: 2px solid Highlight;
+  outline-offset: 2px;
+}
